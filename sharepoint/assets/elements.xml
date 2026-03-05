@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <CustomAction
+        Title="MenuUpdater"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ClientSideComponentId="c681308a-bec1-47b7-b785-1b0f94800040"
+        ClientSideComponentProperties="{&quot;testMessage&quot;:&quot;Test message&quot;}">
+    </CustomAction>
+</Elements>

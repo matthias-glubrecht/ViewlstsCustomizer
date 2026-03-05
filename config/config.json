@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "menu-updater-application-customizer": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/menuUpdater/MenuUpdaterApplicationCustomizer.js",
+          "manifest": "./src/extensions/menuUpdater/MenuUpdaterApplicationCustomizer.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MenuUpdaterApplicationCustomizerStrings": "lib/extensions/menuUpdater/loc/{locale}.js"
+  }
+}
